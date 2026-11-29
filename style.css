@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 1vh;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    background-color: rgb(29, 29, 29);
+    min-height: 100vh;
+}
+span{
+    color: yellow;
+    margin-bottom: 10px;
+    
+    font-size: 5rem;
+    
+
+}
+
+h1{
+    color: white;
+}
+
+button{
+    border: none;
+    border-radius: 4px;
+    padding-inline: 0.5rem;
+    padding-block: 0.2rem;
+    cursor: pointer;
+    width: 6rem;
+    height: 2rem;
+}
+#plus{
+    background-color: rgb(35, 224, 199);
+    color: white;
+}
+#minus{
+    background-color: red;
+    color: white;
+}
+#reset:hover{
+    background-color: rgb(251, 251, 251);
+}
+#plus:hover{
+    background-color: rgb(147, 239, 227);
+    color: white;
+}
+#minus:hover{
+    background-color: rgb(244, 135, 135);
+    color: white;
+}
+#reset{
+    white-space: nowrap;
+}
